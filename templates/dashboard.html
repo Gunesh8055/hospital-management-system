@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #123b5d;
+            color: white;
+            padding: 22px 40px;
+        }
+
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 16px 40px;
+            box-shadow: 0 2px 5px #00000010;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #123b5d;
+            font-weight: bold;
+            margin-right: 30px;
+        }
+
+        main {
+            padding: 35px 40px;
+        }
+
+        .welcome {
+            margin-bottom: 30px;
+        }
+
+        .welcome h2 {
+            margin-bottom: 8px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000010;
+            border-left: 5px solid #168aad;
+        }
+
+        .card h3 {
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 34px;
+            font-weight: bold;
+            color: #123b5d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hospital Management System</h1>
+        <p>Patient, Doctor and Appointment Management</p>
+    </header>
+
+    <nav>
+        <a href="/">Dashboard</a>
+        <a href="/patients">Patients</a>
+        <a href="/doctors">Doctors</a>
+        <a href="/appointments">Appointments</a>
+    </nav>
+
+    <main>
+        <section class="welcome">
+            <h2>Dashboard</h2>
+            <p>Welcome to the Hospital Management System.</p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Patients</h3>
+                <p>{{ patients }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Doctors</h3>
+                <p>{{ doctors }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Appointments</h3>
+                <p>{{ appointments }}</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Hospital Management System | DBMS Mini Project
+    </footer>
+
+</body>
+
+</html>
